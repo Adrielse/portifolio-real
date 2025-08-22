@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Portifolio Adriel</title>
+  </head>
+  <body>
+    <section class="hero">
+      <img class="circle-format" id="img" alt="Foto de perfil" />
+      <div class="container-right">
+      <h1 id="quote">"A consistencia é a chave para o sucesso"</h1>
+      <h2 id="name"></h2>
+      <p id="description"></p>
+      <img src="/public/img/location.png" alt="location" class="location-img" />
+      <p id="location"></p>
+      <div class="social-links">
+        <p id="email"><img src="/public/img/email.png" alt="" /></p>
+        <p id="phone"><img src="/public/img/phone.png" alt="" /></p>
+        <p id="linkedin"><img src="/public/img/linkedin.png" alt="" /></p>
+        <p id="github"><img src="/public/img/github.png" alt="" /></p>
+      </div>
+    </div>
+       <div class="button-container">
+        <button>Explorar Portifolio</button>
+      </div>
+    </section>
+    <div class="animation-loading" style="display: none;">
+
+
+    </div>
+    <script type="module" src="db/index.js"></script>
+  </body>
+  <!-- Modal -->
+  <div class="modal" id="modal" style="display: none">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <p>
+        Significa que ser persistente e manter um esforço contínuo em direção a
+        um objetivo, independentemente das dificuldades ou variações de
+        motivação, é fundamental para alcançar resultados significativos a longo
+        prazo.
+      </p>
+    </div>
+  </div>
+</html>
